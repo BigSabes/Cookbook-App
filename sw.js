@@ -1,6 +1,7 @@
 
-const CACHE_NAME = 'recipe-edit-shell-v3';
-const APP_SHELL = [
+const CACHE_NAME = 'recipe-edit-shell-v4';
+
+const SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
@@ -8,59 +9,76 @@ const APP_SHELL = [
   './icon-512.png'
 ];
 
-self.addEventListener('install', (event) => {
+self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
+      .then(cache => cache.addAll(SHELL))
       .then(() => self.skipWaiting())
   );
 });
 
-self.addEventListener('activate', (event) => {
+self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(
+      .then(keys => Promise.all(
         keys
-          .filter((key) => key.startsWith('recipe-edit-shell-') && key !== CACHE_NAME)
-          .map((key) => caches.delete(key))
+          .filter(k =>
+            k.startsWith('recipe-edit-shell-') &&
+            k !== CACHE_NAME
+          )
+          .map(k => caches.delete(k))
       ))
       .then(() => self.clients.claim())
   );
 });
 
-self.addEventListener('fetch', (event) => {
-  const request = event.request;
-  const url = new URL(request.url);
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  const url = new URL(req.url);
 
-  // Only handle requests for this app. Leave Supabase and importer requests alone.
-  if (url.origin !== self.location.origin) return;
-  if (request.method !== 'GET') return;
+  if (
+    req.method !== 'GET' ||
+    url.origin !== self.location.origin
+  ) return;
 
-  // Always try the network first for page navigations so deployments update promptly.
-  if (request.mode === 'navigate') {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
-          return response;
-        })
-        .catch(() => caches.match('./index.html'))
-    );
-    return;
-  }
+  const scope = new URL(self.registration.scope);
 
-  // Use cached app-shell assets when available; refresh them in the background.
-  event.respondWith(
-    caches.match(request).then((cached) => {
-      const networkFetch = fetch(request).then((response) => {
-        if (response && response.ok) {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-        }
-        return response;
-      });
-      return cached || networkFetch;
-    })
+  const shellPaths = SHELL.map(
+    p => new URL(p, scope).pathname
   );
+
+  if (
+    req.mode === 'navigate' &&
+    shellPaths.includes(url.pathname)
+  ) {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(req);
+
+        if (response.ok) {
+          await (await caches.open(CACHE_NAME)).put(
+            new URL('./index.html', scope),
+            response.clone()
+          );
+        }
+
+        return response;
+      } catch {
+        return (
+          await caches.match(
+            new URL('./index.html', scope)
+          )
+        ) || Response.error();
+      }
+    })());
+
+  } else if (shellPaths.includes(url.pathname)) {
+    event.respondWith((async () => {
+      const cached = await caches.match(req);
+
+      if (cached) return cached;
+
+      return fetch(req);
+    })());
+  }
 });
