@@ -20,7 +20,7 @@
 <script>
 const DB='recipe-edit-v1', STORE='recipes';
 // Replace this with the URL of your deployed Cloudflare Worker (ending in .workers.dev).
-const IMPORT_API_URL='https://recipe-edit-importer.sabia-dylan.workers.dev/;
+const IMPORT_API_URL='https://recipe-edit-importer.sabia-dylan.workers.dev/';
 let db,recipes=[],tab='home',filter='All',search='';
 const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function openDB(){return new Promise((res,rej)=>{let r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore(STORE,{keyPath:'id'});r.onsuccess=()=>{db=r.result;res()};r.onerror=()=>rej(r.error)})}function all(){return new Promise((res,rej)=>{let r=db.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}function put(x){return new Promise((res,rej)=>{let r=db.transaction(STORE,'readwrite').objectStore(STORE).put(x);r.onsuccess=()=>res();r.onerror=()=>rej(r.error)})}function del(id){return new Promise(res=>{let r=db.transaction(STORE,'readwrite').objectStore(STORE).delete(id);r.onsuccess=()=>res()})}async function refresh(){recipes=await all();render()}
