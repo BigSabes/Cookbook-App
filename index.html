@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f1e8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="description" content="Nonna’s Notes — A community’s cookbook"><meta name="apple-mobile-web-app-title" content="Nonna’s Notes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>Nonna’s Notes</title>
+<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f1e8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="description" content="Nonna’s Notes — A community’s cookbook"><meta name="apple-mobile-web-app-title" content="Nonna’s Notes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>Nonna’s Notes</title>
 <style>
 :root{--paper:#f6f1e8;--card:#fffdf8;--ink:#25251f;--muted:#77766d;--line:#e6dfd2;--olive:#65705a;--olive2:#e7eadf;--terra:#b96e50;--serif:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);padding-bottom:calc(86px + env(safe-area-inset-bottom))}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:760px;margin:auto;min-height:100vh}.top{padding:22px 22px 14px;display:flex;justify-content:space-between;align-items:center}.brand{font:italic 22px var(--serif);letter-spacing:-.5px}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:5px}.top-actions{display:flex;gap:8px}.iconbtn{border:1px solid var(--line);background:var(--card);border-radius:50%;width:40px;height:40px;font-size:17px;color:var(--ink)}main{padding:10px 20px 30px}.hero{padding:22px 2px 18px}.hero h1{font:normal 38px/1.04 var(--serif);letter-spacing:-1.2px;margin:4px 0 10px}.hero p{color:var(--muted);font-size:14px;margin:0;line-height:1.5}.search{display:flex;gap:9px;margin:12px 0 18px}.search input{flex:1;min-width:0;border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:var(--card);outline:none}.primary{background:var(--olive);color:white;border:0;border-radius:13px;padding:12px 16px;font-weight:600}.secondary{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:13px;padding:11px 14px}.sectionhead{display:flex;align-items:end;justify-content:space-between;margin:22px 0 12px}.sectionhead h2{font:normal 25px var(--serif);margin:0}.muted{color:var(--muted);font-size:12px}.chips{display:flex;gap:8px;overflow:auto;padding:2px 0 12px;scrollbar-width:none}.chip{white-space:nowrap;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:99px;padding:8px 13px;font-size:12px}.chip.active{background:var(--olive2);border-color:#d6ddca;color:#3e4938}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.recipe{background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;min-width:0}.cover{height:135px;background:linear-gradient(135deg,#e7dfd1,#d3c6b4);display:flex;align-items:center;justify-content:center;font-size:35px;color:#857c6d;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover}.recipebody{padding:12px}.recipebody h3{font:normal 19px/1.15 var(--serif);margin:3px 0 7px}.recipebody .meta{font-size:11px;color:var(--muted)}.tag{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--terra)}.empty{padding:32px 18px;text-align:center;border:1px dashed #d7cebf;border-radius:18px;color:var(--muted);line-height:1.5}.empty strong{display:block;font:normal 23px var(--serif);color:var(--ink);margin-bottom:7px}.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(250,247,240,.96);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:5}.tabs{width:min(720px,100%);display:flex;justify-content:space-around}.tab{border:0;background:none;color:var(--muted);font-size:10px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:3px 15px}.tab b{font-size:19px;font-weight:400}.tab.active{color:var(--olive)}.overlay{position:fixed;inset:0;background:rgba(30,29,24,.45);z-index:10;display:none;align-items:flex-end;justify-content:center}.overlay.show{display:flex}.sheet{background:var(--paper);width:min(760px,100%);max-height:94dvh;overflow:auto;border-radius:23px 23px 0 0;padding:19px 20px calc(24px + env(safe-area-inset-bottom))}.sheethead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.sheethead h2{font:normal 27px var(--serif);margin:0}.close{border:0;background:transparent;font-size:26px;color:var(--muted)}.field{margin:12px 0}.field label{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:0 0 7px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card);color:var(--ink);outline:none}.field textarea{min-height:95px;resize:vertical;line-height:1.45}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hint{font-size:12px;color:var(--muted);line-height:1.45;margin-top:6px}.actions{display:flex;gap:9px;margin-top:17px}.actions>*{flex:1}.detailcover{height:210px;border-radius:17px;overflow:hidden;background:#e5ddcf;display:flex;align-items:center;justify-content:center;font-size:50px}.detailcover img{width:100%;height:100%;object-fit:cover}.detailtitle{font:normal 34px/1.05 var(--serif);margin:15px 0 8px}.detailmeta{font-size:12px;color:var(--muted)}.detailsection{margin-top:22px}.detailsection h3{font:normal 24px var(--serif);margin:0 0 10px}.ingredient{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.ingredient input{accent-color:var(--olive);margin-top:3px}.steps{padding-left:22px}.steps li{padding:0 0 12px 5px;line-height:1.5;font-size:14px}.source{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.notice{padding:11px 13px;background:#eeeadf;border-radius:12px;color:#5f5a4e;font-size:12px;line-height:1.45;margin:12px 0}.hide{display:none!important}.smallbtn{font-size:12px;padding:8px 11px}.cookstep{font:normal 26px/1.3 var(--serif);padding:35px 5px;min-height:180px}.progress{height:4px;background:#e1dacc;border-radius:5px;overflow:hidden}.progress span{display:block;height:100%;background:var(--olive)}@media(min-width:600px){.cover{height:180px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero h1{font-size:48px}}
 .bookbar{display:flex;gap:8px;align-items:center;padding:8px 20px 0}.bookbar select{flex:1;min-width:0;border:1px solid var(--line);border-radius:13px;background:var(--card);padding:11px;color:var(--ink)}.booklist{display:grid;gap:10px}.bookrow{border:1px solid var(--line);background:var(--card);padding:13px;border-radius:13px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}.bookrow select{padding:8px;background:var(--card);border:1px solid var(--line);border-radius:8px}.actions{flex-wrap:wrap}.actions button{min-width:105px}.tab{padding:3px 8px}.bookrow strong{overflow-wrap:anywhere}button:disabled{opacity:.5;cursor:not-allowed}.book-status{padding:0 21px;color:var(--muted);font-size:12px;min-height:15px}.inline-input{width:100%;box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}.booklist .muted{overflow-wrap:anywhere}/* Nonna's Notes — editorial design system */
@@ -17,18 +17,32 @@ main{padding:14px 24px 34px}.hero{padding:5px 0 10px}.hero h1{font:normal clamp(
 @media(min-width:760px){body{padding-bottom:20px}.app{display:grid;grid-template-columns:195px minmax(0,1fr);grid-template-rows:auto auto auto 1fr;align-items:start;column-gap:24px}.top{grid-column:1/-1}.bottom{position:sticky;top:20px;grid-column:1;grid-row:2/5;display:block;background:transparent;border:0;box-shadow:none;padding:20px 0 0 18px}.tabs{width:100%;display:flex;flex-direction:column;align-items:stretch;gap:6px}.tab{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;padding:13px 12px;border-radius:11px;font-size:14px;min-height:50px}.tab.active{background:var(--olive2)}.tab.add-tab .glyph{width:28px;height:28px;font-size:24px}.tab.add-tab{background:var(--olive);color:white}.tab.add-tab .glyph{background:none}.bookbar{grid-column:2;grid-row:2;padding:20px 24px 0 0}.book-status{grid-column:2;grid-row:3;padding:0 24px 0 0}main,.book-page{grid-column:2;grid-row:4;padding:14px 24px 30px 0}.book-page{padding-top:20px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.top-add{display:inline-flex;align-items:center;gap:6px}.overlay{align-items:center;padding:24px}.sheet{border-radius:22px;max-height:90dvh;box-shadow:var(--shadow)}.book-forms{grid-template-columns:1fr 1fr}.toast-stack{bottom:25px}.detailcover{aspect-ratio:16/8}}
 @media(max-width:365px){.brand{font-size:27px}.brand-logo{width:39px;height:39px}.top{padding-left:15px;padding-right:15px}.bookbar{padding-left:15px;padding-right:15px}.bookbar #manageBooks{display:none}.book-status{padding:0 15px}main,.book-page{padding-left:15px;padding-right:15px}.grid{gap:10px}.recipebody{padding:11px}.recipebody h3{font-size:19px}.tab{font-size:10px}.sheet{padding-left:16px;padding-right:16px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.auth-card .auth-full{width:100%;margin-top:10px}.auth-card .auth-status{min-height:20px;overflow-wrap:anywhere}.auth-password-row{display:flex;gap:8px;align-items:center}.auth-password-row input{min-width:0;flex:1}.auth-password-row button{flex:none}.auth-card [role="status"]{line-height:1.5}.auth-card .auth-link{background:transparent;border:0;color:var(--olive-dark);padding:8px;text-decoration:underline}.auth-card .auth-link:disabled{opacity:.48}
 </style></head>
 <body>
-<div id="authGate" class="auth-card" style="display:none">
-  <img class="brand-logo" src="icon-192.png" alt=""><div class="brand">Nonna’s Notes</div><div class="brand-sub">A community’s cookbook</div><h1>Welcome to the kitchen.</h1>
-  <p class="muted" style="font-size:14px;line-height:1.6">Sign in to sync your recipes across devices. Your saved recipes will be available on your iPhone and computer.</p>
-  <form id="authForm" style="margin-top:24px">
+<div id="authGate" class="auth-card">
+  <img class="brand-logo" src="icon-192.png" alt=""><div class="brand">Nonna’s Notes</div><div class="brand-sub">A community’s cookbook</div>
+  <h1 id="authTitle">Welcome to the kitchen.</h1>
+  <p id="authIntro" class="muted" style="font-size:14px;line-height:1.6">Sign in to sync your recipes across devices.</p>
+  <form id="authForm" class="hide" style="margin-top:24px">
     <div class="field"><label for="authEmail">Email</label><input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"></div>
-    <div class="field"><label for="authPassword">Password</label><input id="authPassword" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></div>
-    <div class="actions"><button class="primary" id="signInBtn" type="submit">Sign in</button><button class="secondary" id="signUpBtn" type="button">Create account</button></div>
-    <button class="secondary" id="resetPasswordBtn" type="button" style="width:100%;margin-top:10px">Reset password</button>
-    <p id="authStatus" class="hint" role="status" aria-live="polite"></p>
+    <div class="field" id="authPasswordField"><label for="authPassword">Password</label><div class="auth-password-row"><input id="authPassword" type="password" required autocomplete="current-password"><button type="button" class="secondary" data-password="authPassword" aria-label="Show password" aria-pressed="false">Show</button></div></div>
+    <div class="field hide" id="signupConfirmField"><label for="signupConfirm">Confirm password</label><input id="signupConfirm" type="password" autocomplete="new-password"></div>
+    <button class="primary auth-full" id="signInBtn" type="submit">Sign in</button>
+    <button class="secondary auth-full" id="signUpBtn" type="button">Create account</button>
+    <button class="auth-link auth-full" id="resetPasswordBtn" type="button">Forgot password?</button>
+    <button class="auth-link auth-full hide" id="resendConfirmBtn" type="button">Resend confirmation email</button>
+    <button class="auth-link auth-full hide" id="authBack" type="button">Return to sign in</button>
   </form>
+  <form id="recoveryForm" class="hide" style="margin-top:24px">
+    <div class="field"><label for="newPassword">New password</label><div class="auth-password-row"><input id="newPassword" type="password" minlength="8" required autocomplete="new-password"><button class="secondary" type="button" data-password="newPassword" aria-label="Show password" aria-pressed="false">Show</button></div><p class="hint">Use at least 8 characters. A longer, unique password is recommended.</p></div>
+    <div class="field"><label for="confirmPassword">Confirm new password</label><input id="confirmPassword" type="password" required autocomplete="new-password"></div>
+    <button class="primary auth-full" id="updatePasswordBtn" type="submit">Update password</button>
+    <button class="auth-link auth-full" id="cancelRecoveryBtn" type="button">Cancel and return to sign in</button>
+  </form>
+  <div id="authFinish" class="hide"><button class="primary auth-full" id="finishSignIn" type="button">Return to sign in</button><button class="secondary auth-full hide" id="finishReset" type="button">Request a new reset link</button><button class="secondary auth-full hide" id="finishResend" type="button">Resend confirmation email</button></div>
+  <p id="authStatus" class="hint auth-status" role="status" aria-live="polite">Connecting securely…</p>
+  <noscript><p class="notice">Enable JavaScript to use Nonna’s Notes.</p></noscript>
 </div>
 <div class="app" id="appShell" style="display:none">
 <header class="top"><div class="brand-lockup"><img class="brand-logo" src="icon-192.png" alt=""><div><div class="brand">Nonna’s Notes</div><div class="brand-sub">A community’s cookbook</div></div></div><div class="top-actions"><button class="primary top-add" id="addTop" aria-label="Add recipe"><span class="glyph" aria-hidden="true">＋</span> Add recipe</button><button class="avatar" id="accountBtn" aria-label="Account menu" title="Account">NN</button></div></header>
@@ -41,7 +55,7 @@ main{padding:14px 24px 34px}.hero{padding:5px 0 10px}.hero h1{font:normal clamp(
 <button class="tab" data-tab="favorites"><span class="glyph" aria-hidden="true">♡</span>Favorites</button>
 <button class="tab" data-tab="account"><span class="glyph" aria-hidden="true">◎</span>Account</button>
 </div></nav></div>
-<div class="overlay" id="accountSheet" role="dialog" aria-modal="true" aria-labelledby="accountTitle"><div class="sheet" style="max-width:480px"><div class="sheethead"><h2 id="accountTitle">Your account</h2><button class="close" data-close="accountSheet" aria-label="Close">×</button></div><div class="account-profile"><div id="accountAvatar" class="avatar large">NN</div><div><h3 id="accountName">Your account</h3><p class="muted" id="accountEmail"></p></div></div><div class="menu-list"><button class="menu-item" id="accountBooks"><span class="glyph">▥</span>My cookbooks<span class="arrow">›</span></button><button class="menu-item" id="backupBtn"><span class="glyph">⇩</span>Export current cookbook<span class="arrow">›</span></button><button class="menu-item danger" id="signOutBtn"><span class="glyph">↪</span>Sign out<span class="arrow">›</span></button></div></div></div>
+<div class="overlay" id="accountSheet" role="dialog" aria-modal="true" aria-labelledby="accountTitle"><div class="sheet" style="max-width:480px"><div class="sheethead"><h2 id="accountTitle">Your account</h2><button class="close" data-close="accountSheet" aria-label="Close">×</button></div><div class="account-profile"><div id="accountAvatar" class="avatar large">NN</div><div><h3 id="accountName">Your account</h3><p class="muted" id="accountEmail"></p></div></div><div class="menu-list"><button class="menu-item" id="accountBooks"><span class="glyph">▥</span>My cookbooks<span class="arrow">›</span></button><button class="menu-item" id="backupBtn"><span class="glyph">⇩</span>Export current cookbook<span class="arrow">›</span></button><button class="menu-item" id="accountChangePassword"><span class="glyph" aria-hidden="true">⚿</span>Change password<span class="arrow">›</span></button><button class="menu-item danger" id="signOutBtn"><span class="glyph">↪</span>Sign out<span class="arrow">›</span></button></div></div></div>
 <div class="overlay" id="addSheet" role="dialog" aria-modal="true" aria-labelledby="addTitle"><div class="sheet" style="max-width:520px"><div class="sheethead"><h2 id="addTitle">Add a recipe</h2><button class="close" data-close="addSheet" aria-label="Close">×</button></div><button class="choice" data-mode="website"><span class="symbol">↗</span><span><strong>Import from website</strong><span class="muted">Paste a recipe link.</span></span><span class="arrow">›</span></button><button class="choice" data-mode="text"><span class="symbol">▤</span><span><strong>Paste recipe text</strong><span class="muted">Organize a copied recipe or caption.</span></span><span class="arrow">›</span></button><button class="choice" data-mode="manual"><span class="symbol">✎</span><span><strong>Create manually</strong><span class="muted">Write down your own recipe.</span></span><span class="arrow">›</span></button></div></div>
 <div class="overlay" id="confirmSheet" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" style="z-index:50"><div class="sheet confirm-sheet"><div class="sheethead"><h2 id="confirmTitle">Confirm</h2></div><p id="confirmText"></p><div class="field hide" id="confirmInputField"><label for="confirmInput">Your note</label><textarea id="confirmInput"></textarea></div><div class="actions"><button class="secondary" id="confirmCancel">Cancel</button><button class="primary" id="confirmOK">Confirm</button></div></div></div><div class="toast-stack" id="toastStack" aria-live="polite" role="status"></div>
 
@@ -57,13 +71,36 @@ main{padding:14px 24px 34px}.hero{padding:5px 0 10px}.hero h1{font:normal clamp(
 <div class="overlay" id="cooking" role="dialog" aria-modal="true" aria-label="cooking"><div class="sheet"><div class="sheethead"><h2>Cooking mode</h2><button class="close" data-close="cooking" aria-label="Close">×</button></div><div id="cookContent"></div></div></div>
 <div class="overlay" id="linkSheet" role="dialog" aria-modal="true" aria-label="linkSheet"><div class="sheet"><div class="sheethead"><h2>Save linked recipe</h2><button class="close" data-close="linkSheet" aria-label="Close">×</button></div><p class="hint">One recipe, multiple cookbooks. Changes to the original appear in every linked collection.</p><form id="linkForm"><div class="field"><label for="linkTarget">Destination</label><select id="linkTarget"></select></div><button class="primary" style="width:100%">Save link</button></form></div></div>
 <input type="file" id="backupFile" accept="application/json" class="hide">
+<script>
+const authLink = (() => {
+ const url=new URL(location.href), hash=new URLSearchParams(url.hash.slice(1)), query=url.searchParams;
+ const keys=['access_token','refresh_token','expires_at','expires_in','token_type','type','code','token_hash','error','error_code','error_description','provider_token','provider_refresh_token'];
+ const intent=query.get('auth');
+ const type=hash.get('type')||query.get('type');
+ const found=keys.some(k=>hash.has(k)||query.has(k))||intent==='confirm'||intent==='recovery';
+ let interrupted=false;try{interrupted=sessionStorage.getItem('nonnas-auth-callback')==='1';}catch{}
+ if(!found)return interrupted?{kind:'unknown',invalid:true}:null;
+ const kind=type==='recovery'?'recovery':type==='signup'||type==='email'?'confirm':intent==='recovery'||intent==='confirm'?intent:'unknown';
+ const result={kind,access:hash.get('access_token'),refresh:hash.get('refresh_token'),invalid:hash.has('error')||hash.has('error_code')||query.has('error')||query.has('error_code')||query.has('code')||query.has('token_hash')||(intent&&intent!==kind)||!['signup','email','recovery'].includes(type)};
+ for(const k of keys)query.delete(k);query.delete('auth');
+ if(keys.some(k=>hash.has(k)))url.hash='';
+ try{sessionStorage.setItem('nonnas-auth-callback','1');}catch{}
+ history.replaceState(null,'',url.pathname+url.search+url.hash);
+ return result;
+})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const DB='recipe-edit-v1', STORE='recipes';
 const SUPABASE_URL='https://loxwntcvuayajhhmioyu.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY='sb_publishable_jP2lwi1iyPC7N9hTjAm7oQ_VL16RL_6';
 if(!window.supabase){document.getElementById("authGate").style.display="block";document.getElementById("authStatus").textContent="Could not load the cloud service. Check your connection and reload.";throw new Error("Supabase library unavailable");}
-const supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+// Keep routine sessions persistent, but never let the SDK auto-consume callback URLs.
+const supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{auth:{flowType:'implicit',detectSessionInUrl:false}});
+const authBase=new URL('./',location.href);
+const authRedirect=kind=>{const url=new URL(authBase);url.searchParams.set('auth',kind);return url.href;};
+let authMode='loading',authBusy=false,authReady=false,authBlocked=!!authLink,recoveryClient=null,recoveryUser=null,normalSignOutPending=false;
+const PASSWORD_MIN=8;
 const IMPORT_API_URL='https://recipe-edit-importer.sabia-dylan.workers.dev/';
 let db,recipes=[],tab='home',filter='All',search='',session=null,currentUser=null,personalCookbookId=null,activeBookId=null,books=[],cloudBusy=false,starting=null,linkRecipeId=null;
 const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -94,10 +131,13 @@ function refreshBookControls(){
  $('addTop').disabled=!books.some(canWrite);
 }
 async function loadBooks(){
+ const uid=currentUser?.id;if(!uid||authBlocked)return;
  const {data:rows,error}=await supabaseClient.from('cookbooks').select('id,name,cookbook_type,owner_id').order('created_at');
  if(error)throw error;
- const result=await supabaseClient.from('cookbook_members').select('cookbook_id,role').eq('user_id',currentUser.id);
+ if(uid!==currentUser?.id||authBlocked)return;
+ const result=await supabaseClient.from('cookbook_members').select('cookbook_id,role').eq('user_id',uid);
  if(result.error)throw result.error;
+ if(uid!==currentUser?.id||authBlocked)return;
  const roles=new Map(result.data.map(x=>[x.cookbook_id,x.role]));
  books=rows.filter(b=>roles.has(b.id)).map(b=>({...b,role:roles.get(b.id)}));
  books.sort((a,b)=>Number(b.cookbook_type==='personal')-Number(a.cookbook_type==='personal')||a.name.localeCompare(b.name));
@@ -114,7 +154,7 @@ function inviteToken(value){
 }
 let pendingInvite='';
 try{pendingInvite=inviteToken(location.href);sessionStorage.setItem('recipe-edit-invite',pendingInvite);history.replaceState({},'',location.pathname+location.search)}catch{pendingInvite=sessionStorage.getItem('recipe-edit-invite')||'';}
-if(pendingInvite)$('authStatus').textContent='Sign in or create an account to join the invited cookbook.';
+
 async function joinPending(){
  if(!pendingInvite)return;
  if(!await ask('Join the shared cookbook from this invitation?',{title:'Join cookbook',label:'Join'})){pendingInvite='';sessionStorage.removeItem('recipe-edit-invite');return;}
@@ -147,39 +187,165 @@ async function del(id){
  const x=await supabaseClient.from('cookbook_recipes').delete().eq('cookbook_id',activeBookId).eq('recipe_id',id);if(x.error)throw x.error;
 }
 async function loadCloud(){
- const links=await supabaseClient.from('cookbook_recipes').select('recipe_id').eq('cookbook_id',activeBookId);if(links.error)throw links.error;const ids=links.data.map(x=>x.recipe_id);if(!ids.length){recipes=[];return;}
+ const uid=currentUser?.id,target=activeBookId;if(!uid||authBlocked)return;
+ const links=await supabaseClient.from('cookbook_recipes').select('recipe_id').eq('cookbook_id',activeBookId);if(links.error)throw links.error;if(uid!==currentUser?.id||target!==activeBookId||authBlocked)return;const ids=links.data.map(x=>x.recipe_id);if(!ids.length){recipes=[];return;}
  const [rr,ii,ss,cc,tt,nn,ff,im,vv]=await Promise.all([
   supabaseClient.from('recipes').select('*').in('id',ids).eq('is_archived',false),supabaseClient.from('recipe_ingredients').select('*').in('recipe_id',ids).order('position'),supabaseClient.from('recipe_steps').select('*').in('recipe_id',ids).order('step_number'),supabaseClient.from('recipe_category_links').select('recipe_id,recipe_categories(name)').in('recipe_id',ids),supabaseClient.from('recipe_tag_links').select('recipe_id,recipe_tags(name)').in('recipe_id',ids),supabaseClient.from('recipe_notes').select('recipe_id,note').eq('user_id',currentUser.id).in('recipe_id',ids),supabaseClient.from('recipe_favorites').select('recipe_id').eq('user_id',currentUser.id).in('recipe_id',ids),supabaseClient.from('recipe_images').select('*').in('recipe_id',ids).eq('is_primary',true),supabaseClient.from('recipe_videos').select('*').in('recipe_id',ids)
  ]);for(const z of [rr,ii,ss,cc,tt,nn,ff,im,vv])if(z.error)throw z.error;
  const maps={};for(const row of [...ii.data,...ss.data,...cc.data,...tt.data,...nn.data,...im.data,...vv.data]){(maps[row.recipe_id]??=[]).push(row)}
- const favoriteIds=new Set(ff.data.map(x=>x.recipe_id));recipes=await Promise.all(rr.data.map(async row=>{const id=row.id,group=maps[id]||[],cat=cc.data.find(x=>x.recipe_id===id),note=nn.data.find(x=>x.recipe_id===id),img=im.data.find(x=>x.recipe_id===id),vid=vv.data.find(x=>x.recipe_id===id);let photo='',video='';if(img){const u=await supabaseClient.storage.from('recipe-images').createSignedUrl(img.storage_path,60*15);if(!u.error)photo=u.data.signedUrl;}if(vid){const u=await supabaseClient.storage.from('recipe-videos').createSignedUrl(vid.storage_path,60*15);if(!u.error)video=u.data.signedUrl;}return {id,ownerId:row.owner_id,version:row.updated_at,name:row.title,category:cat?.recipe_categories?.name||'Other',tags:tt.data.filter(x=>x.recipe_id===id).map(x=>x.recipe_tags?.name).filter(Boolean),prep:timeLabel(row.prep_time_minutes),cook:timeLabel(row.cook_time_minutes),servings:Number(row.servings)||4,ingredients:ii.data.filter(x=>x.recipe_id===id).sort((a,b)=>a.position-b.position).map(x=>x.ingredient_name),instructions:ss.data.filter(x=>x.recipe_id===id).sort((a,b)=>a.step_number-b.step_number).map(x=>x.instruction),source:row.source_url||'',notes:note?.note||'',photo,video,favorite:favoriteIds.has(id),created:new Date(row.created_at).getTime(),updated:new Date(row.updated_at).getTime()};}));
+ const favoriteIds=new Set(ff.data.map(x=>x.recipe_id));const loadedRecipes=await Promise.all(rr.data.map(async row=>{const id=row.id,group=maps[id]||[],cat=cc.data.find(x=>x.recipe_id===id),note=nn.data.find(x=>x.recipe_id===id),img=im.data.find(x=>x.recipe_id===id),vid=vv.data.find(x=>x.recipe_id===id);let photo='',video='';if(img){const u=await supabaseClient.storage.from('recipe-images').createSignedUrl(img.storage_path,60*15);if(!u.error)photo=u.data.signedUrl;}if(vid){const u=await supabaseClient.storage.from('recipe-videos').createSignedUrl(vid.storage_path,60*15);if(!u.error)video=u.data.signedUrl;}return {id,ownerId:row.owner_id,version:row.updated_at,name:row.title,category:cat?.recipe_categories?.name||'Other',tags:tt.data.filter(x=>x.recipe_id===id).map(x=>x.recipe_tags?.name).filter(Boolean),prep:timeLabel(row.prep_time_minutes),cook:timeLabel(row.cook_time_minutes),servings:Number(row.servings)||4,ingredients:ii.data.filter(x=>x.recipe_id===id).sort((a,b)=>a.position-b.position).map(x=>x.ingredient_name),instructions:ss.data.filter(x=>x.recipe_id===id).sort((a,b)=>a.step_number-b.step_number).map(x=>x.instruction),source:row.source_url||'',notes:note?.note||'',photo,video,favorite:favoriteIds.has(id),created:new Date(row.created_at).getTime(),updated:new Date(row.updated_at).getTime()};}));
+ if(uid===currentUser?.id&&target===activeBookId&&!authBlocked)recipes=loadedRecipes;
  // Never put cloud recipes into the legacy unscoped local database.
 }
 async function refresh(){
- if(!session)return;
- await loadBooks();await loadCloud();render();
+ if(!session||authBlocked)return;
+ const uid=currentUser?.id;await loadBooks();if(uid!==currentUser?.id||authBlocked)return;await loadCloud();if(uid!==currentUser?.id||authBlocked)return;render();
  showStatus(book()?`${book().cookbook_type==='personal'?'Private cookbook':'Shared cookbook'} · ${book().role}`:'');
 }
 async function safeRefresh(){if(cloudBusy||!session)return;cloudBusy=true;try{await refresh()}catch(e){recipes=[];render();showStatus('Could not refresh: '+(e.message||e));}finally{cloudBusy=false;}}
 
-function showAuth(message=''){ $('appShell').style.display='none';$('authGate').style.display='block';$('authStatus').textContent=message; }
-function showApp(){ $('authGate').style.display='none';$('appShell').style.display='';$('accountBtn').textContent=initials(); }
+function authScreen(mode,message=''){
+ authMode=mode;$('appShell').style.display='none';$('authGate').style.display='block';
+ const copy={
+  loading:['One moment…','Checking your account securely.'],
+  signin:['Welcome to the kitchen.','Sign in to sync your recipes across devices.'],
+  signup:['Create your account','Join the community and start building your cookbook.'],
+  forgot:['Reset your password','Enter your email to receive a secure password reset link.'],
+  resend:['Confirm your email','Enter your email to request a new confirmation link.'],
+  recovery:['Choose a new password','Set a new password for your Nonna’s Notes account.'],
+  confirmed:['Email confirmed!','Your email has been verified. Sign in to start using your cookbook.'],
+  updated:['Password updated!','Sign in again with your new password.'],
+  check:['Check your email','Open the link in the message to continue.'],
+  invalid:['This link cannot be used','It may have expired, been used already or been opened incorrectly. Request a fresh email or sign in.'],
+  blocked:['Sign-in required','We could not clear the previous session. Check your connection and try again.']
+ }[mode];
+ $('authTitle').textContent=copy[0];$('authIntro').textContent=copy[1];
+ const form=['signin','signup','forgot','resend'].includes(mode),pass=['signin','signup'].includes(mode);
+ $('authForm').classList.toggle('hide',!form);$('authPasswordField').classList.toggle('hide',!pass);
+ $('authPassword').required=pass;$('authPassword').autocomplete=mode==='signup'?'new-password':'current-password';
+ $('authPassword').minLength=mode==='signup'?PASSWORD_MIN:0;
+ $('authPassword').placeholder=mode==='signup'?'At least 8 characters':'Enter your password';
+ $('signupConfirmField').classList.toggle('hide',mode!=='signup');$('signupConfirm').required=mode==='signup';
+ $('signInBtn').textContent={signin:'Sign in',signup:'Create account',forgot:'Send reset email',resend:'Resend confirmation email'}[mode]||'Sign in';
+ for(const id of ['signUpBtn','resetPasswordBtn','resendConfirmBtn'])$(id).classList.toggle('hide',mode!=='signin');
+ $('authBack').classList.toggle('hide',mode==='signin');
+ $('recoveryForm').classList.toggle('hide',mode!=='recovery');
+ $('authFinish').classList.toggle('hide',!['confirmed','updated','check','invalid','blocked'].includes(mode));
+ $('finishReset').classList.toggle('hide',!['invalid','check'].includes(mode));$('finishResend').classList.toggle('hide',!['invalid','check'].includes(mode));
+ $('authStatus').textContent=message;clearPasswords();
+}
+function clearPasswords(){for(const id of ['authPassword','signupConfirm','newPassword','confirmPassword']){$(id).value='';$(id).type='password';}document.querySelectorAll('[data-password]').forEach(b=>{b.textContent='Show';b.setAttribute('aria-label','Show password');b.setAttribute('aria-pressed','false');});}
+function showAuth(message=''){authScreen('signin',message|| (pendingInvite?'Sign in to join the invited cookbook.':''));}
+function showApp(){ if(authBlocked)return;authMode='app';clearPasswords();$('authEmail').value='';$('authGate').style.display='none';$('appShell').style.display='';$('accountBtn').textContent=initials(); }
 async function startSession(s){
+ if(s&&authBlocked)return;
  if(starting&&s?.user?.id===currentUser?.id)return starting;
  session=s;currentUser=s?.user||null;recipes=[];books=[];activeBookId=null;personalCookbookId=null;tab='home';filter='All';search='';$('bookSheet').classList.add('hide');$('main').classList.remove('hide');$('bookBar').classList.remove('hide');$('bookStatus').classList.remove('hide');
  document.querySelectorAll('.overlay').forEach(x=>x.classList.remove('show'));
- if(!session){showAuth(pendingInvite?'Sign in to join the invited cookbook.':'');return;}
+ if(!session){$('main').innerHTML='';$('bookList').innerHTML='';$('bookManage').innerHTML='';$('detailContent').innerHTML='';$('cookContent').innerHTML='';$('recipeForm').reset();$('raw').value='';$('importUrl').value='';$('accountEmail').textContent='';if(modalResolver)finishAsk(false);if(!authBlocked)showAuth();return;}
  showApp();render();refreshBookControls();showStatus('Loading cookbooks…');
- starting=(async()=>{try{await loadBooks();await joinPending();await refresh();}catch(e){console.error(e);showStatus('Could not load cookbook: '+(e.message||e));toast('Could not load your cloud cookbook: '+(e.message||e));}})();
+ starting=(async()=>{try{await loadBooks();if(currentUser?.id!==s.user.id||authBlocked)return;await joinPending();if(currentUser?.id!==s.user.id||authBlocked)return;await refresh();}catch(e){console.error(e);showStatus('Could not load cookbook: '+(e.message||e));toast('Could not load your cloud cookbook: '+(e.message||e));}})();
  try{await starting;}finally{starting=null;}
 }
 
-$('authForm').onsubmit=async e=>{e.preventDefault();const btn=$('signInBtn');btn.disabled=true;$('authStatus').textContent='Signing in…';try{const {data,error}=await supabaseClient.auth.signInWithPassword({email:$('authEmail').value.trim(),password:$('authPassword').value});if(error)throw error;await startSession(data.session);}catch(err){$('authStatus').textContent=err.message||'Unable to sign in.';}finally{btn.disabled=false;}};
-$('signUpBtn').onclick=async()=>{const email=$('authEmail').value.trim(),password=$('authPassword').value;if(!email||password.length<6){$('authStatus').textContent='Enter an email and a password with at least 6 characters.';return;}$('authStatus').textContent='Creating account…';const {data,error}=await supabaseClient.auth.signUp({email,password});if(error){$('authStatus').textContent=error.message;return;}if(data.session)await startSession(data.session);else $('authStatus').textContent='Account created. Check your email to confirm your address, then sign in.';};
-$('resetPasswordBtn').onclick=async()=>{const email=$('authEmail').value.trim();if(!email){$('authStatus').textContent='Enter your email address first.';return;}const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});$('authStatus').textContent=error?error.message:'Password reset email sent if that address has an account.';};
+function setAuthBusy(b){
+ authBusy=b;for(const id of ['signInBtn','signUpBtn','resetPasswordBtn','resendConfirmBtn','authBack','updatePasswordBtn','cancelRecoveryBtn','finishSignIn','finishReset','finishResend','accountChangePassword','signOutBtn'])$(id).disabled=b;
+}
+function authError(error){
+ const code=error?.code||'';
+ if(code==='email_not_confirmed')return 'Confirm your email before signing in. You can resend the confirmation email below.';
+ if(code==='invalid_credentials')return 'Email or password is incorrect.';
+ if(code==='over_email_send_rate_limit'||code==='over_request_rate_limit'||error?.status===429)return 'Please wait a moment before trying again.';
+ if(code==='weak_password')return 'Choose a stronger, unique password that meets the account requirements.';
+ if(code==='same_password')return 'Choose a password different from your current password.';
+ if(!navigator.onLine||error?.name==='AuthRetryableFetchError')return 'Check your internet connection and try again.';
+ return 'We could not complete that request. Please try again.';
+}
+function validateEmail(){const input=$('authEmail');return input.reportValidity()?input.value.trim():'';}
+function passwordIssue(a,b){return a.length<PASSWORD_MIN?'Use at least 8 characters.':a!==b?'Passwords do not match.':'';}
+document.querySelectorAll('[data-password]').forEach(b=>b.onclick=()=>{const input=$(b.dataset.password),reveal=input.type==='password';input.type=reveal?'text':'password';b.textContent=reveal?'Hide':'Show';b.setAttribute('aria-label',reveal?'Hide password':'Show password');b.setAttribute('aria-pressed',String(reveal));});
+async function enterRegularSession(s){if(authBlocked||!s)return;await startSession(s);if(!authBlocked&&session?.user?.id===s.user.id)openSharedSource();}
+async function requestReset(email){const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo:authRedirect('recovery')});if(error)throw error;}
+$('authForm').onsubmit=async e=>{
+ e.preventDefault();if(authBusy||authBlocked)return;const email=validateEmail();if(!email)return;
+ const mode=authMode,password=$('authPassword').value;
+ if(mode==='signup'){const issue=passwordIssue(password,$('signupConfirm').value);if(issue){$('authStatus').textContent=issue;return;}}
+ setAuthBusy(true);$('authStatus').textContent='Please wait…';
+ try{
+  if(mode==='signin'){const {data,error}=await supabaseClient.auth.signInWithPassword({email,password});if(error)throw error;if(!data.session)throw new Error();await enterRegularSession(data.session);}
+  else if(mode==='signup'){const {data,error}=await supabaseClient.auth.signUp({email,password,options:{emailRedirectTo:authRedirect('confirm')}});if(error)throw error;if(data.session){authBlocked=true;await leaveCallback('signin','Sign in with your new account.');}else authScreen('check','If this address needs confirmation, a message will arrive shortly.');}
+  else if(mode==='forgot'){await requestReset(email);authScreen('check','If an account exists for this address, a password reset link will arrive shortly.');}
+  else if(mode==='resend'){const {error}=await supabaseClient.auth.resend({type:'signup',email,options:{emailRedirectTo:authRedirect('confirm')}});if(error)throw error;authScreen('check','If this address needs confirmation, a message will arrive shortly.');}
+ }catch(err){$('authStatus').textContent=authError(err);}finally{setAuthBusy(false);}
+};
+$('signUpBtn').onclick=()=>authScreen('signup');
+$('resetPasswordBtn').onclick=()=>authScreen('forgot');
+$('resendConfirmBtn').onclick=()=>authScreen('resend');
+$('authBack').onclick=()=>showAuth();
+function clearCallbackMarker(){try{sessionStorage.removeItem('nonnas-auth-callback');}catch{}}
+async function clearNormalSession(){
+ let result;try{result=await supabaseClient.auth.signOut({scope:'local'});}catch(e){normalSignOutPending=true;throw e;}
+ if(result.error){normalSignOutPending=true;throw result.error;}
+ normalSignOutPending=false;await startSession(null);
+}
+async function leaveCallback(mode,message=''){
+ // Recovery credentials exist only in memory; always drop the reference even if revocation fails.
+ let revokeFailed=false;
+ if(recoveryClient){try{const {error}=await recoveryClient.auth.signOut({scope:'local'});if(error)revokeFailed=true;}catch{revokeFailed=true;}}
+ recoveryClient=null;recoveryUser=null;
+ try{await clearNormalSession();clearCallbackMarker();authBlocked=false;authScreen(mode,message+(revokeFailed?' The temporary session could not be revoked remotely; it has been discarded on this device.':''));}
+ catch{authBlocked=true;authScreen('blocked','Reconnect, then select Return to sign in to retry.');}
+}
+async function processAuthLink(link){
+ authBlocked=true;authScreen('loading');
+ try{await clearNormalSession();}
+ catch{link.access=null;link.refresh=null;authScreen('blocked','Reconnect, then select Return to sign in to retry.');return;}
+ if(link.invalid||!link.access||!link.refresh){link.access=null;link.refresh=null;await leaveCallback('invalid');return;}
+ try{
+  // An isolated non-persistent client cannot turn a recovery link into a normal app session.
+  recoveryClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{auth:{flowType:'implicit',detectSessionInUrl:false,persistSession:false,autoRefreshToken:false,storageKey:'nonnas-auth-ephemeral'}});
+  const {data,error}=await recoveryClient.auth.setSession({access_token:link.access,refresh_token:link.refresh});
+  if(error||!data.session)throw error||new Error();
+  const verified=await recoveryClient.auth.getUser();if(verified.error||!verified.data.user||verified.data.user.id!==data.session.user.id)throw verified.error||new Error();
+  if(link.kind==='confirm'){
+   if(!verified.data.user.email_confirmed_at)throw new Error();
+   await leaveCallback('confirmed');return;
+  }
+  if(link.kind!=='recovery')throw new Error();
+  recoveryUser=verified.data.user.id;authScreen('recovery');
+ }catch{await leaveCallback('invalid');}
+ finally{link.access=null;link.refresh=null;}
+}
+$('recoveryForm').onsubmit=async e=>{
+ e.preventDefault();if(authBusy||authMode!=='recovery'||!recoveryClient||!recoveryUser)return;
+ const password=$('newPassword').value,issue=passwordIssue(password,$('confirmPassword').value);if(issue){$('authStatus').textContent=issue;return;}
+ setAuthBusy(true);$('authStatus').textContent='Updating password…';
+ try{
+  const {data,error}=await recoveryClient.auth.getUser();if(error||data.user?.id!==recoveryUser){await leaveCallback('invalid');return;}
+  const updated=await recoveryClient.auth.updateUser({password});if(updated.error)throw updated.error;
+  await leaveCallback('updated');
+ }catch(err){if(['session_not_found','refresh_token_not_found','bad_jwt','jwt_expired','session_expired','user_not_found'].includes(err?.code)||err?.status===401)await leaveCallback('invalid');else $('authStatus').textContent=authError(err);}
+ finally{$('newPassword').value='';$('confirmPassword').value='';setAuthBusy(false);}
+};
+$('cancelRecoveryBtn').onclick=async()=>{if(authBusy)return;setAuthBusy(true);try{await leaveCallback('signin','Password reset cancelled.');}finally{setAuthBusy(false);}};
+$('finishSignIn').onclick=async()=>{if(authBusy)return;if(normalSignOutPending||authBlocked){setAuthBusy(true);try{await leaveCallback('signin');}finally{setAuthBusy(false);}}else showAuth();};
+$('finishReset').onclick=()=>{if(!authBlocked)authScreen('forgot');};
+$('finishResend').onclick=()=>{if(!authBlocked)authScreen('resend');};
 $('accountBtn').onclick=openAccount;
 $('accountBooks').onclick=()=>{hide('accountSheet');showBooks();};
-$('signOutBtn').onclick=async()=>{if(!await ask('You can sign in again on this device whenever you like.',{title:'Sign out?',label:'Sign out'}))return;const {error}=await supabaseClient.auth.signOut();if(error)return toast(error.message);await startSession(null);showAuth('You have been signed out.');};
+$('accountChangePassword').onclick=async()=>{
+ if(authBusy||!currentUser?.email||authBlocked)return;
+ const email=currentUser.email;
+ if(!await ask('We will send a secure password reset link to your account email.',{title:'Change password',label:'Send link'}))return;
+ setAuthBusy(true);try{await requestReset(email);toast('Check your account email for the password reset link.');}catch(e){toast(authError(e));}finally{setAuthBusy(false);}
+};
+$('signOutBtn').onclick=async()=>{
+ if(authBusy||!await ask('You can sign in again on this device whenever you like.',{title:'Sign out?',label:'Sign out'}))return;
+ setAuthBusy(true);authBlocked=true;
+ try{await clearNormalSession();authBlocked=false;showAuth('You have been signed out.');}
+ catch{authBlocked=false;toast('Unable to sign out. Check your connection and try again.');}
+ finally{setAuthBusy(false);}
+};
 
 const cats=['All','Main Courses','Breakfast','Lunch','Pasta & Noodles','BBQ & Grilling','Soups & Stews','Sides','Desserts','Sauces & Dips','Drinks','Other'];
 function setActiveNav(){document.querySelectorAll('.tab').forEach(b=>{const active=b.dataset.tab===tab;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false')});}
@@ -287,8 +453,27 @@ window.revokeInvite=async(id,invite)=>{if(!await ask('Existing members retain ac
 window.manageMember=async(id,user,role)=>{if(!await ask(role==='remove'?'Remove this member?':'Change this member’s permissions?',{title:'Manage member',label:role==='remove'?'Remove':'Update'}))return manageBook(id);try{await rpc('re_manage_member',{p_book:id,p_user:user,p_role:role});await manageBook(id)}catch(e){toast(e.message||e);await manageBook(id)}};
 const params=new URLSearchParams(location.search);let shared=params.get('text')||params.get('url')||'';
 function openSharedSource(){if(!shared||!books.some(canWrite))return;const url=params.get('url')||((shared.match(/https?:\/\/\S+/)||[])[0]||'');openEditor(null,url?'website':'text');$('source').value=url;$('importUrl').value=url;$('raw').value=params.get('title')?params.get('title')+'\n'+shared:shared;shared='';history.replaceState({},'',location.pathname);}
-(async()=>{try{const {data,error}=await supabaseClient.auth.getSession();if(error)throw error;await startSession(data.session);if(data.session)openSharedSource();supabaseClient.auth.onAuthStateChange((_event,s)=>{if(s?.user?.id!==currentUser?.id)setTimeout(()=>startSession(s).then(()=>{if(s)openSharedSource();}),0);});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});}catch(e){showAuth(e.message||'Could not initialize app.');}})();
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&session&&!document.querySelector('.overlay.show'))safeRefresh();});
-window.addEventListener('online',()=>{if(session&&!document.querySelector('.overlay.show'))safeRefresh();});
+// Register before reading the initial session. Never await Supabase calls inside its auth event callback.
+supabaseClient.auth.onAuthStateChange((event,s)=>{
+ if(event==='PASSWORD_RECOVERY'){
+  authBlocked=true;authScreen('loading');setTimeout(()=>leaveCallback('invalid','Please request a new password reset link.'),0);return;
+ }
+ if(!authReady||authBlocked||authBusy)return;
+ if(event==='TOKEN_REFRESHED'&&s?.user?.id===currentUser?.id){session=s;return;}
+ if(event==='SIGNED_OUT'||s?.user?.id!==currentUser?.id)setTimeout(async()=>{
+  if(authBlocked||authBusy)return;
+  if(!s){await startSession(null);showAuth('Your session has ended. Please sign in.');}
+  else await enterRegularSession(s);
+ },0);
+});
+(async()=>{
+ try{
+  if(authLink)await processAuthLink(authLink);
+  else{const {data,error}=await supabaseClient.auth.getSession();if(error)throw error;if(data.session)await enterRegularSession(data.session);else showAuth();}
+ }catch{authBlocked=false;showAuth('Could not connect to your account. Please try signing in again.');}
+ finally{authReady=true;if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});}
+})();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&session&&!authBlocked&&!document.querySelector('.overlay.show'))safeRefresh();});
+window.addEventListener('online',()=>{if(session&&!authBlocked&&!document.querySelector('.overlay.show'))safeRefresh();});
 
 </script></body></html>
